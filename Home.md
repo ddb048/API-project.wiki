@@ -4,7 +4,7 @@
 ## Database Schema
 ## [Database Schema](https://github.com/ddb048/API-project/wiki#:~:text=API%20Documentation-,Database%20Schema,-Features)
 * Schema of the database
-## Feature List
+## [Feature List](https://github.com/ddb048/API-project/wiki#:~:text=Database%20Schema-,Features,-Redux%20Store%20Shape)
 * Current live Features on Site
 ## Redux Store Shape
 * React-Redux Pseudo-Code
