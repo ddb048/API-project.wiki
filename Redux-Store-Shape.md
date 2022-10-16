@@ -1,4 +1,3 @@
-store = {
   session: {},
   groups: {
     allGroups: {
