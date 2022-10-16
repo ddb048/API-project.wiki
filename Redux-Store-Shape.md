@@ -1,4 +1,4 @@
-  session: {},
+  ```session: {},
   groups: {
     allGroups: {
       [groupId]: {
@@ -43,4 +43,4 @@
       Attendees: [attendeeData],
     },
   },
-};
+};```
